@@ -1,2 +1,2 @@
-# knowledge-base-ui
+# knowledge-ui
 Web UI to browse knowledge base
